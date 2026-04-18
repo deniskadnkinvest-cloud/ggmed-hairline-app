@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Clinical Atelier | Индивидуальное восстановление волос</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#4a586d",
+                        "inverse-primary": "#82d4db",
+                        "surface-container": "#e5eeff",
+                        "tertiary-fixed-dim": "#b9c7e0",
+                        "secondary-fixed-dim": "#e0c385",
+                        "surface": "#f8f9ff",
+                        "primary-fixed-dim": "#82d4db",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#d3e4fe",
+                        "secondary-fixed": "#fedf9e",
+                        "primary-container": "#1e7b82",
+                        "outline": "#6e797a",
+                        "on-primary-container": "#d5fbff",
+                        "on-tertiary-fixed": "#0d1c2f",
+                        "on-tertiary-container": "#f1f5ff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#78622d",
+                        "on-secondary-fixed-variant": "#584412",
+                        "inverse-on-surface": "#eaf1ff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#004f54",
+                        "outline-variant": "#bec9c9",
+                        "secondary": "#715c27",
+                        "surface-bright": "#f8f9ff",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#637187",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#006970",
+                        "surface-container-low": "#eff4ff",
+                        "on-secondary-fixed": "#251a00",
+                        "surface-dim": "#cbdbf5",
+                        "on-surface": "#0b1c30",
+                        "primary-fixed": "#9ef0f8",
+                        "surface-container-highest": "#d3e4fe",
+                        "background": "#f8f9ff",
+                        "inverse-surface": "#213145",
+                        "secondary-container": "#fedf9e",
+                        "on-background": "#0b1c30",
+                        "on-tertiary-fixed-variant": "#3a485c",
+                        "primary": "#006167",
+                        "surface-container-high": "#dce9ff",
+                        "on-surface-variant": "#3e494a",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#002022",
+                        "tertiary-fixed": "#d5e3fd",
+                        "surface-container-lowest": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Newsreader', serif; }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm shadow-[#4a586d]/5">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-[#006167] dark:text-[#1e7b82] hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-xl font-serif italic text-[#006167] dark:text-[#1e7b82] tracking-tight">The Clinical Atelier</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<nav class="flex gap-6 text-sm font-sans font-medium uppercase tracking-widest text-[#4a586d]">
+<a class="text-[#715c27] font-semibold" href="#">Главная Lumina</a>
+<a class="hover:opacity-80 transition-opacity" href="#">Наши работы</a>
+<a class="hover:opacity-80 transition-opacity" href="#">Цены</a>
+<a class="hover:opacity-80 transition-opacity" href="#">Контакты</a>
+</nav>
+<button class="text-[#006167] dark:text-[#1e7b82] font-sans text-sm font-bold border-l border-outline-variant pl-6">
+                Тел: Лондон
+            </button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<!-- Hero Section -->
+<section class="px-6 md:px-12 py-12 md:py-24 grid md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7 space-y-8">
+<h1 class="text-5xl md:text-7xl lg:text-8xl leading-[1.1] text-primary">
+                Ваш будущий образ, <br/>
+<span class="italic font-light">точно спрогнозированный</span>
+</h1>
+<p class="text-lg md:text-xl text-tertiary max-w-xl font-body leading-relaxed">
+                Опыт пересечения хирургического мастерства и эстетического искусства. Используя нашу запатентованную технологию AI-Mirror, мы визуализируем ваше восстановление еще до того, как будет пересажен первый фолликул.
+            </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="px-8 py-5 rounded-full bg-primary text-white font-bold flex items-center gap-3 shadow-2xl shadow-primary/20 hover:bg-primary-container transition-all active:translate-y-0.5">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">face_retouching_natural</span>
+                    Попробовать AI-зеркало
+                </button>
+<button class="px-8 py-5 rounded-full border border-outline-variant text-primary font-bold hover:bg-surface-container-low transition-all">
+                    Посмотреть результаты
+                </button>
+</div>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl shadow-black/10">
+<img alt="экстремальный крупный план идеально восстановленной линии роста волос с видимыми отдельными фолликулами, элитное студийное освещение, минималистичная эстетика" class="w-full h-full object-cover" data-alt="extreme close-up of a perfectly restored hairline with individual follicles visible, high-end studio lighting, minimalist aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXB5xc-2ZakotvXVVUpEJTu1RB46mCNaRaz-hgkiK6r0xdLPHF_XTCGtS8SQUx7A1vd0tpwACZWlm8qSfx-zJDdemjyr-nGzRFl-ca0z5F3XP6dRwMfygMXKsWbFke0ytCOVqjrrhC5Oygj_qUZpu8u5mfShO7clmXt4Cl0Mw_DKWmU2aLzVX3W7m7UAP3wP8XcHzUzWPEYDgDBfFU8Bv8VHSChQaEFQVXAJ5fuC-fYMueKHWadFSuL97tuK8Z9j8Fv-J98OXGNAg"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-secondary-container p-6 rounded-xl shadow-xl max-w-[200px]">
+<span class="text-secondary font-serif italic text-3xl block mb-1">99.4%</span>
+<p class="text-xs font-bold uppercase tracking-widest text-on-secondary-container">Соответствие плотности</p>
+</div>
+</div>
+</section>
+<!-- Positioning Section -->
+<section class="bg-surface-container-low py-24 px-6 md:px-12">
+<div class="max-w-4xl mx-auto text-center space-y-6">
+<h2 class="text-3xl md:text-5xl text-primary italic">Философия ателье</h2>
+<div class="h-px w-24 bg-secondary mx-auto"></div>
+<p class="text-xl md:text-2xl font-serif text-tertiary leading-relaxed italic">
+                "Мы не просто восстанавливаем волосы; мы создаем визуальное наследие наших клиентов. Каждый граф — это мазок кисти, каждая процедура — шедевр клинической точности."
+            </p>
+<div class="grid md:grid-cols-3 gap-12 pt-16 text-left">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-primary text-4xl">magnification_small</span>
+<h3 class="text-xl font-bold text-primary">Микро-FUE Точность</h3>
+<p class="text-sm text-tertiary font-body">Использование инструментов для экстракции диаметром 0.6 мм для минимального рубцевания и сохранения донорской зоны.</p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-primary text-4xl">architecture</span>
+<h3 class="text-xl font-bold text-primary">Эстетическое картирование</h3>
+<p class="text-sm text-tertiary font-body">Компьютерный дизайн, адаптированный к вашей уникальной геометрии лица и костной структуре.</p>
+</div>
+<div class="space-y-4">
+<span class="material-symbols-outlined text-primary text-4xl">health_and_safety</span>
+<h3 class="text-xl font-bold text-primary">Биоклеточная поддержка</h3>
+<p class="text-sm text-tertiary font-body">Интегрированная PRP и цитокиновая терапия для обеспечения выживаемости графтов на 98%+.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Before/After Cases (Bento Grid) -->
+<section class="py-24 px-6 md:px-12">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="text-secondary font-bold uppercase tracking-widest text-xs">Примеры работ</span>
+<h2 class="text-4xl md:text-6xl text-primary mt-2">Клинические результаты</h2>
+</div>
+<a class="text-primary font-bold border-b-2 border-secondary pb-1 hidden md:block" href="#">Все работы</a>
+</div>
+<div class="grid md:grid-cols-12 grid-rows-2 gap-6 min-h-[700px]">
+<div class="md:col-span-8 md:row-span-2 bg-surface-container-lowest rounded-xl overflow-hidden group cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+<div class="relative h-full">
+<img alt="разделенный экран, показывающий 40-летнего мужчину до и через 12 месяцев после пересадки волос, высококачественная редакционная портретная съемка" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="split screen showing a 40-year-old man before and 12 months after hair transplant, high-end editorial portraiture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGCuSlfZ4yIa46hEhKCtO_HShkLXSCnNmvFdlg3tiwFf9LI_4dxZDDLU1qs1Y_F8cwmPTG6rPuhR1090juyrl_fp3uOFzbBxygVUTKuyB5BECPgTTzmLsBymlMSqSIoE1mhiwcooVsXItZpBtK_k0Rt4wXdJdFPbRiFHkTFnCrq5QN-LUIxr3wF9Ra50MOQMkTAGNo9Jhzyn11wNL-UUFFbBNzN3zB45s2OINTkqXWbXRpa2M_xsF38RuQG4Hq1N_etYdZC8yVueA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<p class="text-xs uppercase tracking-widest font-bold mb-2">Пациент 1042 — 2 800 графтов</p>
+<h3 class="text-3xl font-serif">Восстановление фронтальной линии</h3>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-500">
+<img alt="макро крупный план зажившей макушки с густым ростом волос, мягкий солнечный свет из окна" class="w-full h-full object-cover" data-alt="macro close-up of a healed crown area with dense hair growth, soft sunlight through window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz21NuCUnsG2JLUsZq2UaM47YBKr8nGmVpDKVTXcGmknrWcn-9ftJ51DA7tIzf70DGLyjNrnKW6j5tJARutoIkm1Gl_4qALvqp7yZ2wDQpdHb2C5pR5EzrNVgMl85RGmSeE6lOrHrEhVG7pBphWDcKa9-4mU-8u8RrBcK5P4r_AfhKgj26DPmTGtPwTttwKwdzEWWotntf6tF0K8KTKO8WYYJWjbILgwPR5JxBRCYXx6xs45M5WT3Ykv3OsA-4JRKxVU8LXAfm6z4"/>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-500">
+<img alt="стилизованное черно-белое фото хирурга по пересадке волос за работой с операционным микроскопом" class="w-full h-full object-cover" data-alt="stylized black and white photo of hair transplant surgeon at work with surgical microscope" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi0aA9LjEkrLccINTehVpw_qi09swo3jdEhSu6hKzqulxPvcD7SSAScRsIRGdc-2hIggQsYe5RWLC4nx3Rh1LoREGQXLQ8r8Ha1qo7PGoUzD8aN41ywl86XAvLZ4PdM4SBDl5MmO3V2eS_m7v1RG_xmD5WQHtLDJuT1fOob2813xhUoqG2O2Ohh50QcumzEAyqOfn-mLXDKHn_PpGYYkXj_YXtja_jXaBZa_Vu7ASWX54eBqK-YH__6DOdb5IESnBApRt1xyu2GhU"/>
+</div>
+</div>
+</section>
+<!-- Trust Block: Doctors -->
+<section class="bg-surface-container-high py-24 px-6 md:px-12">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-6xl text-primary mb-4">Ведущие хирурги</h2>
+<p class="text-tertiary font-body">Наша команда состоит из сертифицированных специалистов с более чем 15 000 успешных операций по восстановлению.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-16">
+<div class="flex flex-col md:flex-row gap-8 items-center md:items-start text-center md:text-left">
+<div class="w-48 h-64 flex-shrink-0 bg-white rounded-xl overflow-hidden shadow-lg -rotate-2">
+<img alt="портрет выдающегося хирурга средних лет в белом халате, профессиональное освещение, мягкий фон" class="w-full h-full object-cover" data-alt="portrait of a distinguished middle-aged male surgeon in a white lab coat, professional lighting, soft background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9UrBokjWpwnHk3HhNz4gW15hPejUpPr_d_lkVgXabVOP4QbUkscEag-I5FNfTsHk1hHxFyy7ut5IeGz8GkoqDm7ixtC6mPOYI9l_Y8CwZJf0Bhaorj24cA8J2l8YwtvKLv9bddMD2Mcfpink7ltPGY05HZbEMBv-L1uJxyA6L8YXdQ9vmjzeThPLrCt-v6oBLTCxiyOSPOFM4URQaFFgKLpZ38326K1QY9WP2Z08tfrXVrHnsGSNFunYr-L5vo70Xr6PEAFAndSk"/>
+</div>
+<div class="space-y-4">
+<h3 class="text-3xl text-primary italic">Д-р Алистер Торн</h3>
+<p class="text-secondary font-bold text-xs uppercase tracking-widest">Медицинский директор • Член ISHRS</p>
+<p class="text-tertiary font-body leading-relaxed">Пионер техники "Артизанального распределения фолликулов", специализирующийся на высокоплотном восстановлении фронтальной зоны для взыскательных клиентов.</p>
+<div class="flex gap-4 pt-2 justify-center md:justify-start">
+<span class="px-3 py-1 bg-white text-[10px] font-bold text-primary rounded-full uppercase tracking-tighter">Награда за выдающиеся достижения 2023</span>
+<span class="px-3 py-1 bg-white text-[10px] font-bold text-primary rounded-full uppercase tracking-tighter">Сертификат ABHRS</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-8 items-center md:items-start text-center md:text-left">
+<div class="w-48 h-64 flex-shrink-0 bg-white rounded-xl overflow-hidden shadow-lg rotate-2">
+<img alt="портрет уверенной в себе женщины-хирурга с темными волосами, клиническая обстановка с современным оборудованием на фоне" class="w-full h-full object-cover" data-alt="portrait of a confident female surgeon with dark hair, clinical setting with modern equipment in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG3xFfAc-kaVlSCcGjY6ZIWjhb7HE4C0VKOORIrJ8uEaBSFMTrs1mB6ufsf0xlfy1tq2S8i7clgGxouXkz4dUY5hPZD8Go5njJygAvxJiRpxd2YzCSp0kMw5QXfBUtHnCZ0QnJDIYHrfNC7D7fd00ONDb8N9e5MpV5XYi4k1GI96Xe2Gr3xhtgOqKnyp-f1qStQ2nFHKWO_Jj-vY_riJi5OXIiDdYWqnzySTqBVKxDrX4Uz3I65rZ48q-DaBIUTC8MDSvsjU1HKIo"/>
+</div>
+<div class="space-y-4">
+<h3 class="text-3xl text-primary italic">Д-р Елена Вэнс</h3>
+<p class="text-secondary font-bold text-xs uppercase tracking-widest">Ведущий специалист по регенерации</p>
+<p class="text-tertiary font-body leading-relaxed">Специалист по биоинтегрированным графтам и роботизированной FUE, фокусирующийся на долгосрочной устойчивости и сохранении донорской зоны.</p>
+<div class="flex gap-4 pt-2 justify-center md:justify-start">
+<span class="px-3 py-1 bg-white text-[10px] font-bold text-primary rounded-full uppercase tracking-tighter">Приз за инновации 2022</span>
+<span class="px-3 py-1 bg-white text-[10px] font-bold text-primary rounded-full uppercase tracking-tighter">Член WFI</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Guarantees -->
+<section class="py-24 px-6 md:px-12 bg-white">
+<div class="grid md:grid-cols-4 gap-8">
+<div class="p-8 bg-surface rounded-xl border-l-4 border-secondary space-y-4">
+<span class="material-symbols-outlined text-secondary text-4xl">verified_user</span>
+<h4 class="text-lg font-bold text-primary uppercase tracking-wider">ПОЖИЗНЕННЫЙ РОСТ</h4>
+<p class="text-sm text-tertiary font-body">Мы гарантируем рост каждого пересаженного фолликула на всю жизнь, иначе мы проведем повторную процедуру бесплатно.</p>
+</div>
+<div class="p-8 bg-surface rounded-xl border-l-4 border-secondary space-y-4">
+<span class="material-symbols-outlined text-secondary text-4xl">visibility</span>
+<h4 class="text-lg font-bold text-primary uppercase tracking-wider">НУЛЕВАЯ ВИДИМОСТЬ</h4>
+<p class="text-sm text-tertiary font-body">Наша техника микроэкстракции гарантирует, что донорские зоны останутся незаметными даже при короткой стрижке.</p>
+</div>
+<div class="p-8 bg-surface rounded-xl border-l-4 border-secondary space-y-4">
+<span class="material-symbols-outlined text-secondary text-4xl">encrypted</span>
+<h4 class="text-lg font-bold text-primary uppercase tracking-wider">КОНФИДЕНЦИАЛЬНЫЙ УХОД</h4>
+<p class="text-sm text-tertiary font-body">Частные входы и консьерж-сервис в палатах восстановления для абсолютной конфиденциальности пациента.</p>
+</div>
+<div class="p-8 bg-surface rounded-xl border-l-4 border-secondary space-y-4">
+<span class="material-symbols-outlined text-secondary text-4xl">history_edu</span>
+<h4 class="text-lg font-bold text-primary uppercase tracking-wider">ПИСЬМЕННАЯ ГАРАНТИЯ</h4>
+<p class="text-sm text-tertiary font-body">Юридическое обязательство по обеспечению вашей удовлетворенности и соблюдению протоколов безопасности.</p>
+</div>
+</div>
+</section>
+<!-- Treatment Options -->
+<section class="py-24 px-6 md:px-12">
+<div class="grid md:grid-cols-2 gap-12">
+<div class="group relative overflow-hidden rounded-xl aspect-video md:aspect-square flex items-end p-12 bg-primary">
+<img alt="абстрактные хирургические инструменты и чистая медицинская среда, бирюзово-белая цветовая палитра" class="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:scale-110 transition-transform duration-1000" data-alt="abstract surgical tools and clean medical environment, teal and white color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDm8EAAjzG0-h2oRVLMfYzLC7SbywGIMrRrQrTw-rVByZJlxj-7VFlIXmc-4YY5xqzH87HjUSWG6UgIVMEe-0cSfFi0Rp0Kxy9YAbmLxKMbIl3caaXE-pNryQ1lHZlgaEMt84nj126iqnj_wWec3GODNLty64hKDbU3DZ8erFj97MVJVpFBIYGQ4xc_6j29tDY3dnXf99sxWeH_ZU1iBhpmR379oZWg5Mc6pu9TtX59Sdkgi4MawRMi-yFBamGQWhf3vvW7Q4G_RA"/>
+<div class="relative z-10 space-y-4">
+<span class="px-4 py-1 bg-secondary text-white text-[10px] font-bold uppercase tracking-widest rounded-full">Основное решение</span>
+<h2 class="text-4xl text-white">Хирургическое мастерство</h2>
+<p class="text-white/80 font-body max-w-sm">Процедуры DHI, FUE и Sapphire FUE для постоянного, высокоплотного восстановления волос.</p>
+<button class="flex items-center gap-2 text-white font-bold group">
+                        Исследовать процедуры <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl aspect-video md:aspect-square flex items-end p-12 bg-tertiary-container">
+<img alt="макросъемка лабораторных флаконов и сложного медицинского оборудования, синие и грифельные тона" class="absolute inset-0 w-full h-full object-cover opacity-30 group-hover:scale-110 transition-transform duration-1000" data-alt="macro of laboratory vials and sophisticated medical equipment, blue and slate tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbfCxiwqyoWOt94IwQItWD70saPoNZ2zLVP5a_OOTjL7KlVN1YFdDSiwKA44UPR4HBhI1IDxkMSUAhHX40OqlfVMTGrDZdKaBxNAwyDAjlvBglTCL3lXg6c8PHXjCtiVj9Li1DgyewVFct1qdqKpEIa6Nd5rFTUs1Wn-L2pMnYY7EiVrNtpkeeaq-XpJSoR0khqKsRPGWnIqPKWNY8yLlFKk5wtqEuAqN7HdU0qsrvbtSsPHtdM9uP6foL7zaFYu_Ny8gEFTwsmMs"/>
+<div class="relative z-10 space-y-4">
+<span class="px-4 py-1 bg-primary text-white text-[10px] font-bold uppercase tracking-widest rounded-full">Поддерживающий уход</span>
+<h2 class="text-4xl text-white">Медицинская оптимизация</h2>
+<p class="text-white/80 font-body max-w-sm">Нехирургические протоколы, включая терапию экзосомами, PRP и индивидуальные наружные средства.</p>
+<button class="flex items-center gap-2 text-white font-bold group">
+                        Исследовать методы лечения <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-between items-center px-2">
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] md:w-fit md:min-w-[400px] rounded-full bg-[#006167]/95 dark:bg-[#004d52]/95 backdrop-blur-lg shadow-2xl shadow-[#006167]/20 flex items-center p-2">
+<a class="flex flex-1 items-center justify-center gap-2 text-white/90 py-4 hover:bg-[#1e7b82] transition-colors font-sans Manrope uppercase tracking-widest text-[10px] font-bold" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+            Записаться на консультацию
+        </a>
+<div class="w-px h-8 bg-white/20"></div>
+<a class="flex flex-1 items-center justify-center gap-2 bg-[#715c27] text-white rounded-full py-4 mx-1 active:translate-y-0.5 duration-200 font-sans Manrope uppercase tracking-widest text-[10px] font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">face_retouching_natural</span>
+            Попробовать AI-зеркало
+        </a>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-inverse-on-surface py-24 px-6 md:px-12">
+<div class="max-w-7xl mx-auto grid md:grid-cols-12 gap-16">
+<div class="md:col-span-4 space-y-8">
+<span class="text-2xl font-serif italic text-primary-fixed tracking-tight">The Clinical Atelier</span>
+<p class="text-sm text-surface-variant font-body leading-relaxed">
+                Мировой лидер в восстановлении волос, базирующийся на Харли-стрит, Лондон. Сочетание 20-летнего хирургического опыта с новейшими разработками в области эстетического планирования на базе ИИ.
+            </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">mail</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-8 grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="space-y-6">
+<h5 class="text-xs font-bold uppercase tracking-widest text-secondary-fixed">Услуги</h5>
+<ul class="space-y-4 text-sm text-surface-variant font-body">
+<li><a class="hover:text-white transition-colors" href="#">Трансплантация FUE</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Техника DHI</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Восстановление бровей</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Пересадка бороды</a></li>
+<li><a class="hover:text-white transition-colors" href="#">PRP-терапия</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="text-xs font-bold uppercase tracking-widest text-secondary-fixed">Ресурсы</h5>
+<ul class="space-y-4 text-sm text-surface-variant font-body">
+<li><a class="hover:text-white transition-colors" href="#">Процесс</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Гид по ценам</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Уход после операции</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Истории успеха</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Клинические исследования</a></li>
+</ul>
+</div>
+<div class="space-y-6 col-span-2 md:col-span-1">
+<h5 class="text-xs font-bold uppercase tracking-widest text-secondary-fixed">Контакты</h5>
+<ul class="space-y-4 text-sm text-surface-variant font-body">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed">location_on</span>
+                        14 Harley St, London W1G 9PQ
+                    </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed">call</span>
+                        +44 (0) 20 7946 0123
+                    </li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed">schedule</span>
+                        Пн–Сб: 09:00 – 19:00
+                    </li>
+</ul>
+</div>
+</div>
+</div>
+<div class="mt-24 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-widest text-surface-variant font-bold">
+<p>© 2024 The Clinical Atelier. Зарегистрировано в Англии и Уэльсе.</p>
+<div class="flex gap-8">
+<a class="hover:text-white" href="#">Политика конфиденциальности</a>
+<a class="hover:text-white" href="#">Условия использования</a>
+<a class="hover:text-white" href="#">Права пациентов</a>
+</div>
+</div>
+</footer>
+<style>
+  .popup-overlay{position:fixed;inset:0;background:rgba(25,28,33,.5);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;z-index:100;animation:fadeIn .2s ease}
+  .popup-overlay.show{display:flex}
+  .popup-card{background:#fff;border-radius:24px;padding:32px;max-width:420px;width:90%;box-shadow:0 24px 64px -12px rgba(25,28,33,.2);animation:popIn .25s cubic-bezier(.2,.9,.3,1.2)}
+  .popup-title{font-family:Manrope,sans-serif;font-weight:800;font-size:22px;margin-bottom:8px;color:#191c21}
+  .popup-text{color:#424752;font-size:15px;line-height:1.5;margin-bottom:24px}
+  .popup-actions{display:flex;gap:12px;justify-content:flex-end}
+  .popup-btn{padding:12px 24px;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;transition:all .15s;border:none}
+  .popup-btn-primary{background:#006167;color:#fff}
+  .popup-btn-primary:hover{background:#1e7b82}
+  .popup-btn-secondary{background:#f2f3fb;color:#191c21}
+  .popup-btn-secondary:hover{background:#e7e8f0}
+  .popup-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:24px}
+  .popup-tile{padding:16px;border:1px solid #c2c6d4;border-radius:16px;cursor:pointer;text-align:center;font-weight:600;transition:all .15s}
+  .popup-tile:hover{border-color:#006167;background:#f2f3fb}
+  .toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#191c21;color:#fff;padding:14px 24px;border-radius:999px;font-weight:500;box-shadow:0 12px 32px -8px rgba(0,0,0,.3);z-index:200;animation:toastIn .3s cubic-bezier(.2,.9,.3,1.2)}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes popIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+  @keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+</style>
+<div id="popup-root"></div>
+<script>
+(function(){
+  const POPUPS={
+    connect:{title:'Book a Consultation',text:'Choose how you\'d like to connect with our specialists:',tiles:['Video Call','In-Clinic London','WhatsApp','Email'],confirm:null},
+    book:{title:'Request Consultation',text:'Our patient coordinator will contact you within 15 minutes to confirm your appointment.',confirm:'Confirm',toast:'Request sent ✓'},
+    save:{toast:'Saved to your profile ✓'},
+    share:{title:'Share Your Results',text:'Copy the link to share your AI hairline preview:',confirm:'Copy Link',toast:'Link copied ✓'},
+    call:{title:'Call Our Clinic',text:'London: +44 20 7946 0958\nMoscow: +7 495 123-45-67\n\nAvailable Mon–Sat, 9:00–19:00',confirm:'OK'},
+    filter:{title:'Filter',text:'Select a period:',tiles:['Today','This Week','This Month','All Time']},
+    hairlines:{title:'Choose Hairline Style',text:'Select a variant to preview on your photo:',tiles:['Natural Classic','Lower & Fuller','Maximum Coverage','Subtle Refinement']},
+  };
+  function showToast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200);}
+  window.__toast=showToast;
+  function show(type){
+    const cfg=POPUPS[type];if(!cfg)return;
+    if(!cfg.title&&cfg.toast){showToast(cfg.toast);return;}
+    const root=document.getElementById('popup-root');
+    const tiles=cfg.tiles?`<div class="popup-tiles">${cfg.tiles.map(t=>`<div class="popup-tile" data-tile="${t}">${t}</div>`).join('')}</div>`:'';
+    const actions=cfg.confirm?`<div class="popup-actions"><button class="popup-btn popup-btn-secondary" data-close>Cancel</button><button class="popup-btn popup-btn-primary" data-confirm>${cfg.confirm}</button></div>`:`<div class="popup-actions"><button class="popup-btn popup-btn-primary" data-close>Close</button></div>`;
+    root.innerHTML=`<div class="popup-overlay show" data-overlay><div class="popup-card"><div class="popup-title">${cfg.title}</div><div class="popup-text" style="white-space:pre-line">${cfg.text||''}</div>${tiles}${actions}</div></div>`;
+    root.querySelector('[data-overlay]').addEventListener('click',e=>{if(e.target.hasAttribute('data-overlay'))root.innerHTML='';});
+    root.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>root.innerHTML=''));
+    root.querySelectorAll('[data-tile]').forEach(t=>t.addEventListener('click',()=>{root.innerHTML='';showToast('Selected: '+t.dataset.tile);}));
+    const conf=root.querySelector('[data-confirm]');
+    if(conf)conf.addEventListener('click',()=>{root.innerHTML='';if(cfg.toast)showToast(cfg.toast);});
+  }
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-popup]');
+    if(b){e.preventDefault();show(b.dataset.popup);}
+    const a=e.target.closest('a[href="#"]');
+    if(a){e.preventDefault();showToast('Coming soon');}
+  });
+})();
+</script>
+
+</body></html>

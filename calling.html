@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface": "#181c1b",
+                    "on-secondary-fixed-variant": "#005047",
+                    "primary-fixed": "#d6e3ff",
+                    "surface-container-high": "#e5e9e7",
+                    "background": "#f7faf8",
+                    "tertiary-fixed-dim": "#ffb59a",
+                    "on-tertiary-container": "#ffccbb",
+                    "on-background": "#181c1b",
+                    "surface-container-low": "#f1f4f2",
+                    "on-secondary-container": "#006f63",
+                    "outline-variant": "#bec9c6",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#2d3130",
+                    "primary": "#00468a",
+                    "on-secondary-fixed": "#00201c",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#ebefec",
+                    "on-primary-container": "#c5d9ff",
+                    "inverse-on-surface": "#eef1ef",
+                    "surface-bright": "#f7faf8",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#a8c8ff",
+                    "surface": "#f7faf8",
+                    "secondary": "#006b5f",
+                    "primary-container": "#005db4",
+                    "surface-variant": "#e0e3e1",
+                    "on-tertiary-fixed-variant": "#71361f",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#90f4e3",
+                    "tertiary-fixed": "#ffdbcf",
+                    "surface-container-highest": "#e0e3e1",
+                    "secondary-container": "#8df1e0",
+                    "on-primary-fixed": "#001b3d",
+                    "on-tertiary-fixed": "#380d00",
+                    "surface-tint": "#005db5",
+                    "secondary-fixed-dim": "#73d8c7",
+                    "tertiary": "#70351e",
+                    "on-surface-variant": "#3e4947",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#8d4c33",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#a8c8ff",
+                    "on-primary-fixed-variant": "#00468b",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#d7dbd9",
+                    "outline": "#6e7977"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .call-gradient {
+            background: linear-gradient(180deg, rgba(247, 250, 248, 0.8) 0%, rgba(235, 239, 236, 0.9) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/20 overflow-hidden">
+<!-- Background Layer (Soft Blurred Artistic Background) -->
+<div class="fixed inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/5 via-surface to-secondary/5"></div>
+<img alt="Background atmosphere" class="w-full h-full object-cover opacity-20 blur-3xl scale-110" data-alt="abstract soft flowing curves in shades of light blue and sage green with organic shapes and cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNf7LPQ2oZtobtZi2Bp9yv1ULdOb5VnBZNUF7E1xsS0OTLziRf35IpNV0ZHDQC1a9TX52ny1q3we8gbPbosbeur6JFbtwPug_UObJjwHpEl4mzjxlzZzB3W-v_hDGKToqnBb51CW61OsHzS-eFZN7CGmzgDolvbW4EabtVyOuZdIo088ScC_CZEOhp0vKm5azvY3Ytvb3BtFXluZpeeTJEt6YuMlM_xqTpY_LIe1lIPHnCT-coh5zLreCuJg2XSM2qRRAwlqxm4O4"/>
+</div>
+<!-- Main Call Canvas -->
+<main class="relative z-10 min-h-screen flex flex-col items-center justify-between py-12 px-8 max-w-md mx-auto">
+<!-- Header: TopAppBar (Shared Logic Implementation) -->
+<!-- Suppressing leading_icon and trailing_avatar as per 'focused journey' rules for in-call screen -->
+<header class="w-full flex items-center justify-center h-16">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="font-headline font-bold text-lg tracking-tight text-on-surface-variant">End-to-end encrypted</span>
+</div>
+</header>
+<!-- Identity Section: The Tactile Ether -->
+<section class="flex flex-col items-center text-center space-y-6">
+<!-- Large Contact Avatar -->
+<div class="relative p-1 rounded-full bg-gradient-to-b from-primary/20 to-transparent">
+<div class="w-48 h-48 rounded-full border-4 border-surface-container-lowest overflow-hidden shadow-[0_8px_32px_rgba(0,70,138,0.15)] bg-surface-container">
+<img alt="Alexander Smith" class="w-full h-full object-cover" data-alt="professional portrait of a middle-aged man with short dark hair wearing a neutral grey linen shirt in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB93ppYDYuKRuEkbPY6TduHIxos2cPqBa_T9uKS4k-9EE7hbrPLtmhhWkZpCj51ct9NquACeN3R00iL2jagYpjtIGvvPgSbeOVQqP_BoDLRkUCwEzgsuHqik5YUxb5HZiWwYQL4uF_06iOFW8kPseboRS7A7OJ43KkKg7uJl9VaY4t-v94M-jW2c8e3XaPRtPc82oFGXZSwtkrRKT70FpAhGWSEzqivfC60IKhmsMXX1dax87CqV0XK5E9AXAo-xu_ZFvFEmZ5_RjU"/>
+</div>
+</div>
+<div class="space-y-1">
+<h1 class="font-headline font-extrabold text-3xl tracking-tight text-on-surface">Alexander Smith</h1>
+<p class="font-label text-sm font-semibold text-on-secondary-container tracking-widest uppercase opacity-80">Mobile</p>
+<div class="pt-4">
+<span class="font-body text-xl font-medium text-primary tracking-tighter tabular-nums">00:45</span>
+</div>
+</div>
+</section>
+<!-- Functional Grid: 2x3 Grid of Functional Icons -->
+<section class="w-full grid grid-cols-3 gap-y-10 gap-x-4 px-4 py-8">
+<!-- Mute -->
+<div class="flex flex-col items-center space-y-3 group cursor-pointer">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-surface-container-high transition-all group-active:scale-95 group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-on-surface text-2xl" data-icon="mic_off">mic_off</span>
+</div>
+<span class="font-label text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Mute</span>
+</div>
+<!-- Keypad -->
+<div class="flex flex-col items-center space-y-3 group cursor-pointer">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-surface-container-high transition-all group-active:scale-95 group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-on-surface text-2xl" data-icon="dialpad">dialpad</span>
+</div>
+<span class="font-label text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Keypad</span>
+</div>
+<!-- Speaker -->
+<div class="flex flex-col items-center space-y-3 group cursor-pointer">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-secondary-container transition-all group-active:scale-95">
+<span class="material-symbols-outlined text-on-secondary-container text-2xl" data-icon="volume_up" style="font-variation-settings: 'FILL' 1;">volume_up</span>
+</div>
+<span class="font-label text-[11px] font-bold uppercase tracking-wider text-on-secondary-container">Speaker</span>
+</div>
+<!-- Add Call -->
+<div class="flex flex-col items-center space-y-3 group cursor-pointer">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-surface-container-high transition-all group-active:scale-95 group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-on-surface text-2xl" data-icon="add_call">add_call</span>
+</div>
+<span class="font-label text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Add Call</span>
+</div>
+<!-- FaceTime -->
+<div class="flex flex-col items-center space-y-3 group cursor-pointer opacity-40">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-surface-container-high transition-all group-active:scale-95 group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-on-surface text-2xl" data-icon="videocam">videocam</span>
+</div>
+<span class="font-label text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">FaceTime</span>
+</div>
+<!-- Contacts -->
+<div class="flex flex-col items-center space-y-3 group cursor-pointer">
+<div class="w-16 h-16 rounded-full flex items-center justify-center bg-surface-container-high transition-all group-active:scale-95 group-hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-on-surface text-2xl" data-icon="account_circle">account_circle</span>
+</div>
+<span class="font-label text-[11px] font-bold uppercase tracking-wider text-on-surface-variant">Contacts</span>
+</div>
+</section>
+<!-- Action Section: End Call -->
+<footer class="w-full flex justify-center pb-8">
+<button class="w-20 h-20 rounded-full bg-error flex items-center justify-center shadow-[0_12px_32px_rgba(186,26,26,0.3)] transition-transform active:scale-90 hover:scale-105">
+<span class="material-symbols-outlined text-on-error text-4xl transform rotate-[135deg]" data-icon="call" style="font-variation-settings: 'FILL' 1;">call</span>
+</button>
+</footer>
+</main>
+<!-- Contextual Overlay (Editorial Accent) -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-20 pointer-events-none">
+<div class="px-6 py-2 glass-effect rounded-full border border-outline-variant/10 shadow-sm">
+<p class="font-body text-[10px] text-outline tracking-widest font-semibold uppercase">Voice HD Enabled</p>
+</div>
+</div>
+<style>
+  .popup-overlay{position:fixed;inset:0;background:rgba(25,28,33,.5);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;z-index:100;animation:fadeIn .2s ease}
+  .popup-overlay.show{display:flex}
+  .popup-card{background:#fff;border-radius:24px;padding:32px;max-width:420px;width:90%;box-shadow:0 24px 64px -12px rgba(25,28,33,.2);animation:popIn .25s cubic-bezier(.2,.9,.3,1.2)}
+  .popup-title{font-family:Manrope,sans-serif;font-weight:800;font-size:22px;margin-bottom:8px;color:#191c21}
+  .popup-text{color:#424752;font-size:15px;line-height:1.5;margin-bottom:24px}
+  .popup-actions{display:flex;gap:12px;justify-content:flex-end}
+  .popup-btn{padding:12px 24px;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;transition:all .15s;border:none}
+  .popup-btn-primary{background:#006167;color:#fff}
+  .popup-btn-primary:hover{background:#1e7b82}
+  .popup-btn-secondary{background:#f2f3fb;color:#191c21}
+  .popup-btn-secondary:hover{background:#e7e8f0}
+  .popup-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:24px}
+  .popup-tile{padding:16px;border:1px solid #c2c6d4;border-radius:16px;cursor:pointer;text-align:center;font-weight:600;transition:all .15s}
+  .popup-tile:hover{border-color:#006167;background:#f2f3fb}
+  .toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#191c21;color:#fff;padding:14px 24px;border-radius:999px;font-weight:500;box-shadow:0 12px 32px -8px rgba(0,0,0,.3);z-index:200;animation:toastIn .3s cubic-bezier(.2,.9,.3,1.2)}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes popIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+  @keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+</style>
+<div id="popup-root"></div>
+<script>
+(function(){
+  const POPUPS={
+    connect:{title:'Book a Consultation',text:'Choose how you\'d like to connect with our specialists:',tiles:['Video Call','In-Clinic London','WhatsApp','Email'],confirm:null},
+    book:{title:'Request Consultation',text:'Our patient coordinator will contact you within 15 minutes to confirm your appointment.',confirm:'Confirm',toast:'Request sent ✓'},
+    save:{toast:'Saved to your profile ✓'},
+    share:{title:'Share Your Results',text:'Copy the link to share your AI hairline preview:',confirm:'Copy Link',toast:'Link copied ✓'},
+    call:{title:'Call Our Clinic',text:'London: +44 20 7946 0958\nMoscow: +7 495 123-45-67\n\nAvailable Mon–Sat, 9:00–19:00',confirm:'OK'},
+    filter:{title:'Filter',text:'Select a period:',tiles:['Today','This Week','This Month','All Time']},
+    hairlines:{title:'Choose Hairline Style',text:'Select a variant to preview on your photo:',tiles:['Natural Classic','Lower & Fuller','Maximum Coverage','Subtle Refinement']},
+  };
+  function showToast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200);}
+  window.__toast=showToast;
+  function show(type){
+    const cfg=POPUPS[type];if(!cfg)return;
+    if(!cfg.title&&cfg.toast){showToast(cfg.toast);return;}
+    const root=document.getElementById('popup-root');
+    const tiles=cfg.tiles?`<div class="popup-tiles">${cfg.tiles.map(t=>`<div class="popup-tile" data-tile="${t}">${t}</div>`).join('')}</div>`:'';
+    const actions=cfg.confirm?`<div class="popup-actions"><button class="popup-btn popup-btn-secondary" data-close>Cancel</button><button class="popup-btn popup-btn-primary" data-confirm>${cfg.confirm}</button></div>`:`<div class="popup-actions"><button class="popup-btn popup-btn-primary" data-close>Close</button></div>`;
+    root.innerHTML=`<div class="popup-overlay show" data-overlay><div class="popup-card"><div class="popup-title">${cfg.title}</div><div class="popup-text" style="white-space:pre-line">${cfg.text||''}</div>${tiles}${actions}</div></div>`;
+    root.querySelector('[data-overlay]').addEventListener('click',e=>{if(e.target.hasAttribute('data-overlay'))root.innerHTML='';});
+    root.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>root.innerHTML=''));
+    root.querySelectorAll('[data-tile]').forEach(t=>t.addEventListener('click',()=>{root.innerHTML='';showToast('Selected: '+t.dataset.tile);}));
+    const conf=root.querySelector('[data-confirm]');
+    if(conf)conf.addEventListener('click',()=>{root.innerHTML='';if(cfg.toast)showToast(cfg.toast);});
+  }
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-popup]');
+    if(b){e.preventDefault();show(b.dataset.popup);}
+    const a=e.target.closest('a[href="#"]');
+    if(a){e.preventDefault();showToast('Coming soon');}
+  });
+})();
+</script>
+
+</body></html>

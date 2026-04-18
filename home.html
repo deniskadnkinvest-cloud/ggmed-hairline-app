@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Clinical Atelier | Премиальное восстановление волос</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4a586d",
+                    "inverse-primary": "#82d4db",
+                    "surface-container": "#e5eeff",
+                    "tertiary-fixed-dim": "#b9c7e0",
+                    "secondary-fixed-dim": "#e0c385",
+                    "surface": "#f8f9ff",
+                    "primary-fixed-dim": "#82d4db",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#d3e4fe",
+                    "secondary-fixed": "#fedf9e",
+                    "primary-container": "#1e7b82",
+                    "outline": "#6e797a",
+                    "on-primary-container": "#d5fbff",
+                    "on-tertiary-fixed": "#0d1c2f",
+                    "on-tertiary-container": "#f1f5ff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#78622d",
+                    "on-secondary-fixed-variant": "#584412",
+                    "inverse-on-surface": "#eaf1ff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#004f54",
+                    "outline-variant": "#bec9c9",
+                    "secondary": "#715c27",
+                    "surface-bright": "#f8f9ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#637187",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#006970",
+                    "surface-container-low": "#eff4ff",
+                    "on-secondary-fixed": "#251a00",
+                    "surface-dim": "#cbdbf5",
+                    "on-surface": "#0b1c30",
+                    "primary-fixed": "#9ef0f8",
+                    "surface-container-highest": "#d3e4fe",
+                    "background": "#f8f9ff",
+                    "inverse-surface": "#213145",
+                    "secondary-container": "#fedf9e",
+                    "on-background": "#0b1c30",
+                    "on-tertiary-fixed-variant": "#3a485c",
+                    "primary": "#006167",
+                    "surface-container-high": "#dce9ff",
+                    "on-surface-variant": "#3e494a",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#002022",
+                    "tertiary-fixed": "#d5e3fd",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "1rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        .font-serif { font-family: 'Newsreader', serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-fixed selection:text-on-secondary-container min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm shadow-[#4a586d]/5 flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#006167] dark:text-[#1e7b82] cursor-pointer hover:opacity-80 transition-opacity">menu</span>
+<h1 class="text-xl font-serif italic text-[#006167] dark:text-[#1e7b82] tracking-tight">The Clinical Atelier</h1>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<nav class="flex gap-6 text-sm font-sans Manrope uppercase tracking-widest font-bold">
+<a class="text-[#715c27] font-semibold" href="#">Главная</a>
+<a class="text-[#4a586d] dark:text-slate-400 hover:opacity-80 transition-opacity" href="#">Услуги</a>
+<a class="text-[#4a586d] dark:text-slate-400 hover:opacity-80 transition-opacity" href="#">Академия</a>
+</nav>
+<div class="h-4 w-[1px] bg-outline-variant/30"></div>
+<button class="text-[#006167] dark:text-[#1e7b82] text-sm font-sans Manrope font-bold hover:opacity-80 transition-opacity">Лондон</button>
+</div>
+<div class="md:hidden">
+<button class="bg-primary text-white px-4 py-2 rounded-full text-xs font-bold uppercase tracking-widest">Позвонить</button>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 relative">
+<!-- NavigationDrawer -->
+<aside class="lg:col-span-4 h-fit bg-white dark:bg-slate-950 rounded-r-3xl shadow-2xl shadow-black/10 flex flex-col gap-6 p-10 sticky top-28">
+<div class="mb-2">
+<p class="text-xs font-sans Manrope uppercase tracking-[0.2em] text-secondary font-bold mb-1">Меню клиники</p>
+<h2 class="font-serif Newsreader text-3xl text-[#006167] dark:text-[#1e7b82]">Коллекция</h2>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="group flex items-center gap-4 py-3 text-[#006167] dark:text-[#1e7b82] font-serif italic text-2xl hover:pl-4 transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="groups">groups</span>
+                    Команда
+                </a>
+<a class="group flex items-center gap-4 py-3 text-[#4a586d] dark:text-slate-400 font-sans Manrope text-lg hover:pl-4 transition-all duration-300 hover:text-primary" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="photo_library">photo_library</span>
+                    Наши работы
+                </a>
+<a class="group flex items-center gap-4 py-3 text-[#4a586d] dark:text-slate-400 font-sans Manrope text-lg hover:pl-4 transition-all duration-300 hover:text-primary" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="payments">payments</span>
+<div class="flex flex-col">
+<span>Прайс-лист</span>
+<span class="text-[10px] uppercase tracking-wider opacity-60">Доступна рассрочка</span>
+</div>
+</a>
+<a class="group flex items-center gap-4 py-3 text-[#4a586d] dark:text-slate-400 font-sans Manrope text-lg hover:pl-4 transition-all duration-300 hover:text-primary" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="star_rate">star_rate</span>
+                    Отзывы
+                </a>
+<a class="group flex items-center gap-4 py-3 text-[#4a586d] dark:text-slate-400 font-sans Manrope text-lg hover:pl-4 transition-all duration-300 hover:text-primary" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="menu_book">menu_book</span>
+                    Статьи
+                </a>
+<a class="group flex items-center gap-4 py-3 text-[#4a586d] dark:text-slate-400 font-sans Manrope text-lg hover:pl-4 transition-all duration-300 hover:text-primary" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="mail">mail</span>
+                    Контакты
+                </a>
+</nav>
+<div class="mt-8 pt-8 bg-slate-50 dark:bg-slate-900 -mx-10 px-10 pb-10 rounded-b-3xl">
+<p class="text-[10px] font-sans Manrope uppercase tracking-widest text-tertiary mb-4">Прямая связь</p>
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-xl" data-icon="location_on">location_on</span>
+<div>
+<p class="text-sm font-bold text-on-surface">Харли-стрит, Лондон</p>
+<p class="text-xs text-tertiary">W1G 9QD, Великобритания</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-xl" data-icon="call">call</span>
+<div>
+<p class="text-sm font-bold text-on-surface">+44 20 7946 0123</p>
+<p class="text-xs text-tertiary">Линия для приоритетной записи</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="lg:col-span-8 flex flex-col gap-12">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="order-2 md:order-1">
+<h3 class="font-serif text-5xl md:text-6xl text-primary leading-tight mb-6">Искусство в каждом <br/><span class="italic text-secondary">фолликуле.</span></h3>
+<p class="text-tertiary text-lg max-w-md mb-8 leading-relaxed">Погрузитесь в индивидуальное путешествие по восстановлению волос в нашем эксклюзивном лондонском пространстве. Наука встречается с тонким прикосновением мастера.</p>
+<button class="bg-gradient-to-b from-primary to-primary-container text-white px-10 py-4 rounded-full font-bold shadow-lg shadow-primary/20 hover:scale-95 duration-150 transition-transform">
+                        Записаться на экскурсию
+                    </button>
+</div>
+<div class="order-1 md:order-2 rounded-xl overflow-hidden aspect-[4/5] bg-surface-container-low shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Макросъемка волосяных фолликулов" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVKEru9QL98KZhwyDVoJjqrsXsLOodZku3Rvxd7LEz7Bh1uszRV7Y6Q0idnthWQMXSmAiAvgDwTsRD_kda21HH7BvfRc_fJBz4vBkzC7V8xAvMCpFTjvwi-a4yG3kHktRbhciFvwM-RlE7f8MkblYnNHmqWpQmpnQ7Od9QFozqJedKoVAmNZg-L98RgmgO4Sa4Scx1aJsU7pojeTK6zZVAjBuL9XO0OnaLWC7L83-QUTmey_7iqniuW_hgr2EP1ROK70JaZsaWBo0"/>
+</div>
+</section>
+<!-- Bento Grid Works -->
+<section>
+<div class="flex justify-between items-end mb-8">
+<div>
+<p class="text-secondary font-bold uppercase tracking-widest text-[10px] mb-2">Портфолио</p>
+<h4 class="font-serif text-3xl text-primary">Наши работы</h4>
+</div>
+<a class="text-sm font-bold text-primary flex items-center gap-2" href="#">Галерея <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-4 grid-rows-2 gap-4 h-[500px]">
+<div class="col-span-2 row-span-2 rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Профиль мужчины с восстановленной линией роста волос" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3IYsV25RffUWGUTkNYXxH_SIFfyJSq2Iwsnk6prjkqouhut75kqISdQ6JKTnwt7yzld9SAQbYzLgqM0U8t5eEkusjPL9nRBs2keUSRnHVMLi5j_-ArpRE2HgKOf0HCaUC2BBNElZThuej2V_srY4D3zyenls1GPbB64aI-vlXw974xD1FTkKqOXLR8BYw4tZR9TTYtNID0yMWBGgWMeX33mlOiNopx-_hYXDu0d4kO1M5h1q6PVL0hwMQiQ4MuddgHqe2FnMDSL4"/>
+</div>
+<div class="col-span-2 row-span-1 rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Интерьер современной операционной" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_ROdp3qPbGIuITn7AZ3RAF3LoM6Zx_vEVisZt7H6jm1iS4XycvA1n-GDEa987gZyupFYX5aH1pyhoyu3pjuUDY1PPNHE1TomJtJRFlRp4IpIkmM-rVixsXzYJZXA64dAJqPQosbdqrwdBv3ojSM9ZnMPn5LBU2nY6JHwqIG5hgV-riU7jEODCEyZ6OQXOplab31g68LLofD8MntKU5ge-hZ38_sJbzNSBWByD0rmqUxHGVp3TaolAANVtZ56EXbE9ASrqaA05wcc"/>
+</div>
+<div class="col-span-1 row-span-1 rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Медицинские инструменты" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZE_XkJ4hsTbDKJVAYkbtDT2C5E8Ok4bu8MUfn15JbVsT1e1PihvzvWxiT3XexZSPc2MUBwRh-MM7usX1g7GDU0mtdg1HSrbDxmU5JDwXbtDsjuWZwJ8vpXbludm8GSk9bTsmEBOdBPGD4WwRwf9FmLCRxEDuFBYAV8VbGxKwADPFlecb9Rulv_Lv_aQG5AVaG2KU8p32Fc45kTMc1L_l_-rPZoTufQy7CPm--VlrFi32OZbYx1h3YZ4Bda4Nr_o_gdn0aGyyK-IQ"/>
+</div>
+<div class="col-span-1 row-span-1 rounded-lg overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Рука врача со стеклянным флаконом" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT7njkeqmMS3zTlzAsNRVlc1poMK7pkasv5y3WwuJ6bag7yczKCuDH-Ww0-8Gl16o-XtGeXvW8mQ7Aaz2b5FN-ktRnVPJLd6LCvxW_Hd_hMZ6kSF8Yd-Km7BWOA39-reQkKlx7ulX1FATTW1CWfV8TZXzMSNPNl3ZZANa9MvIknYhKPMwZXudg8VT8QNq6P_Wk2-x3NmJ4MkjwXSjx2luCX4xpQpUQsMTCMkT5eIe_jgePnFBBUlrFiCPjECXNVsBCYdqMyEm4RGU"/>
+</div>
+</div>
+</section>
+<!-- Articles Section -->
+<section class="bg-surface-container-low p-10 rounded-xl">
+<div class="mb-10">
+<h4 class="font-serif text-3xl text-primary mb-2 italic">Научные журналы</h4>
+<p class="text-tertiary">Объясняем эволюцию экстракции фолликулярных объединений и хирургическое превосходство.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4 group">
+<div class="aspect-video rounded-lg overflow-hidden mb-2">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Микроскопический вид структуры волос" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtEVDYztviN3xRZU2wkWBUI-Fjac0DKZ1iRb9xjpAGjOOy6F3VXiBvWh99ySILlM2fc5p34HkFvrlEJ_LxNFMqLn7g1ir5L798hc0LWwXcI71hEfNuWOnU3qyQ_I40LYNZNDnd0wKudZvA0yQVlVyTJKby3fzKWWnUaLw_a5_3dtyMyKNQTX0NhrVPMjup5RcQcZ_WpY0HUy5tqrTXUV95u6wnzxJhO2pU1JZGfy0D1ojKQyhqonuDQnYi1sVY5wCg4hxi8KCvYEU"/>
+</div>
+<h5 class="font-bold text-on-surface leading-tight">Современная эра трансплантации FUE</h5>
+<p class="text-sm text-tertiary line-clamp-2">Как технологические достижения позволяют добиваться практически незаметных результатов.</p>
+<a class="text-xs font-bold text-secondary uppercase tracking-widest mt-auto underline decoration-secondary/30 underline-offset-4" href="#">Читать журнал</a>
+</div>
+<div class="flex flex-col gap-4 group">
+<div class="aspect-video rounded-lg overflow-hidden mb-2">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Концептуальное изображение ДНК" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhdyS-e7zx-gnHIaExGuB0pOkvtelHC8X8yeU_CCfzLNUwJ23DewuabidUD38C6dEWtlcN_5QVnQlgHCviDhyg5s188WDKXb2eDMkD1kxedv9SbI8Bt_R47_whu_VuwuyWuL3Txr6OFyL11om96vLZTmhX-9oMHA2htOgNAgydcYOqkjnDERrkQ9C8ro4-1IH9x06cIey-aVOaRPTBp5DakJw_gW-NME7xzdaXC-QCYGKuk_N-1vNpKR-lI5lA6FANv33yxrD0r-M"/>
+</div>
+<h5 class="font-bold text-on-surface leading-tight">После операции: Первые 30 дней</h5>
+<p class="text-sm text-tertiary line-clamp-2">Полное руководство по обеспечению выживаемости графтов и оптимальному заживлению в первый месяц.</p>
+<a class="text-xs font-bold text-secondary uppercase tracking-widest mt-auto underline decoration-secondary/30 underline-offset-4" href="#">Читать журнал</a>
+</div>
+<div class="flex flex-col gap-4 group">
+<div class="aspect-video rounded-lg overflow-hidden mb-2">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Лабораторное оборудование" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPKAB9cKJNT0q_9Y0f2ONpkmG1q2y0z3S0EcbN7T0HIeG0br6F7ReChgbDhEvM8sI2bKlIVh-BPpd_Iay4CIUrgi454Fx5apfbj2AEF8A5KolhvvBLcNg7BL14CQKCdafm5Gv0aeip6se9-A_5GFMn8v2t5FPZOqdhkpLtahBYgEVQycn0PrlTY1x08GdnBoWmpstlehEz_dNM-3UKG5FGpIrHJtkSm7S5PkeBY79YCGEZP1KwQ7twKkSXkG7X94cY0mdSNxDe4ps"/>
+</div>
+<h5 class="font-bold text-on-surface leading-tight">Исследование интеграции стволовых клеток</h5>
+<p class="text-sm text-tertiary line-clamp-2">Как мы используем вспомогательную терапию для повышения густоты естественного восстановления волос.</p>
+<a class="text-xs font-bold text-secondary uppercase tracking-widest mt-auto underline decoration-secondary/30 underline-offset-4" href="#">Читать журнал</a>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-between items-center px-2">
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] md:w-[600px] rounded-full bg-[#006167]/95 dark:bg-[#004d52]/95 backdrop-blur-lg flex justify-between items-center px-2 py-2 shadow-2xl shadow-[#006167]/20">
+<button class="flex flex-1 items-center justify-center gap-2 bg-[#715c27] text-white rounded-full py-4 mx-1 transition-all duration-200 active:translate-y-0.5">
+<span class="material-symbols-outlined text-lg" data-icon="calendar_month">calendar_month</span>
+<span class="font-sans Manrope uppercase tracking-widest text-[10px] font-bold">Записаться на консультацию</span>
+</button>
+<button class="flex flex-1 items-center justify-center gap-2 text-white/90 py-4 hover:bg-[#1e7b82] rounded-full transition-colors active:translate-y-0.5">
+<span class="material-symbols-outlined text-lg" data-icon="face_retouching_natural">face_retouching_natural</span>
+<span class="font-sans Manrope uppercase tracking-widest text-[10px] font-bold">Попробовать AI-зеркало</span>
+</button>
+</div>
+</nav>
+<footer class="bg-surface-container-highest pt-20 pb-40 px-6">
+<div class="max-w-7xl mx-auto text-center">
+<h2 class="font-serif italic text-4xl text-primary mb-8">The Clinical Atelier</h2>
+<div class="flex flex-wrap justify-center gap-12 text-sm font-sans Manrope uppercase tracking-widest font-bold text-tertiary">
+<a class="hover:text-primary transition-colors" href="#">Политика конфиденциальности</a>
+<a class="hover:text-primary transition-colors" href="#">Условия использования</a>
+<a class="hover:text-primary transition-colors" href="#">Аккредитации</a>
+<a class="hover:text-primary transition-colors" href="#">Карьера</a>
+</div>
+<p class="mt-12 text-xs text-tertiary/60 font-sans tracking-wide">© 2024 THE CLINICAL ATELIER. ЗАРЕГИСТРИРОВАНО В АНГЛИИ И УЭЛЬСЕ.</p>
+</div>
+</footer>
+<style>
+  .popup-overlay{position:fixed;inset:0;background:rgba(25,28,33,.5);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;z-index:100;animation:fadeIn .2s ease}
+  .popup-overlay.show{display:flex}
+  .popup-card{background:#fff;border-radius:24px;padding:32px;max-width:420px;width:90%;box-shadow:0 24px 64px -12px rgba(25,28,33,.2);animation:popIn .25s cubic-bezier(.2,.9,.3,1.2)}
+  .popup-title{font-family:Manrope,sans-serif;font-weight:800;font-size:22px;margin-bottom:8px;color:#191c21}
+  .popup-text{color:#424752;font-size:15px;line-height:1.5;margin-bottom:24px}
+  .popup-actions{display:flex;gap:12px;justify-content:flex-end}
+  .popup-btn{padding:12px 24px;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;transition:all .15s;border:none}
+  .popup-btn-primary{background:#006167;color:#fff}
+  .popup-btn-primary:hover{background:#1e7b82}
+  .popup-btn-secondary{background:#f2f3fb;color:#191c21}
+  .popup-btn-secondary:hover{background:#e7e8f0}
+  .popup-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:24px}
+  .popup-tile{padding:16px;border:1px solid #c2c6d4;border-radius:16px;cursor:pointer;text-align:center;font-weight:600;transition:all .15s}
+  .popup-tile:hover{border-color:#006167;background:#f2f3fb}
+  .toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#191c21;color:#fff;padding:14px 24px;border-radius:999px;font-weight:500;box-shadow:0 12px 32px -8px rgba(0,0,0,.3);z-index:200;animation:toastIn .3s cubic-bezier(.2,.9,.3,1.2)}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes popIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+  @keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+</style>
+<div id="popup-root"></div>
+<script>
+(function(){
+  const POPUPS={
+    connect:{title:'Book a Consultation',text:'Choose how you\'d like to connect with our specialists:',tiles:['Video Call','In-Clinic London','WhatsApp','Email'],confirm:null},
+    book:{title:'Request Consultation',text:'Our patient coordinator will contact you within 15 minutes to confirm your appointment.',confirm:'Confirm',toast:'Request sent ✓'},
+    save:{toast:'Saved to your profile ✓'},
+    share:{title:'Share Your Results',text:'Copy the link to share your AI hairline preview:',confirm:'Copy Link',toast:'Link copied ✓'},
+    call:{title:'Call Our Clinic',text:'London: +44 20 7946 0958\nMoscow: +7 495 123-45-67\n\nAvailable Mon–Sat, 9:00–19:00',confirm:'OK'},
+    filter:{title:'Filter',text:'Select a period:',tiles:['Today','This Week','This Month','All Time']},
+    hairlines:{title:'Choose Hairline Style',text:'Select a variant to preview on your photo:',tiles:['Natural Classic','Lower & Fuller','Maximum Coverage','Subtle Refinement']},
+  };
+  function showToast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200);}
+  window.__toast=showToast;
+  function show(type){
+    const cfg=POPUPS[type];if(!cfg)return;
+    if(!cfg.title&&cfg.toast){showToast(cfg.toast);return;}
+    const root=document.getElementById('popup-root');
+    const tiles=cfg.tiles?`<div class="popup-tiles">${cfg.tiles.map(t=>`<div class="popup-tile" data-tile="${t}">${t}</div>`).join('')}</div>`:'';
+    const actions=cfg.confirm?`<div class="popup-actions"><button class="popup-btn popup-btn-secondary" data-close>Cancel</button><button class="popup-btn popup-btn-primary" data-confirm>${cfg.confirm}</button></div>`:`<div class="popup-actions"><button class="popup-btn popup-btn-primary" data-close>Close</button></div>`;
+    root.innerHTML=`<div class="popup-overlay show" data-overlay><div class="popup-card"><div class="popup-title">${cfg.title}</div><div class="popup-text" style="white-space:pre-line">${cfg.text||''}</div>${tiles}${actions}</div></div>`;
+    root.querySelector('[data-overlay]').addEventListener('click',e=>{if(e.target.hasAttribute('data-overlay'))root.innerHTML='';});
+    root.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>root.innerHTML=''));
+    root.querySelectorAll('[data-tile]').forEach(t=>t.addEventListener('click',()=>{root.innerHTML='';showToast('Selected: '+t.dataset.tile);}));
+    const conf=root.querySelector('[data-confirm]');
+    if(conf)conf.addEventListener('click',()=>{root.innerHTML='';if(cfg.toast)showToast(cfg.toast);});
+  }
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-popup]');
+    if(b){e.preventDefault();show(b.dataset.popup);}
+    const a=e.target.closest('a[href="#"]');
+    if(a){e.preventDefault();showToast('Coming soon');}
+  });
+})();
+</script>
+
+</body></html>

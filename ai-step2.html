@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4a586d",
+                    "inverse-primary": "#82d4db",
+                    "surface-container": "#e5eeff",
+                    "tertiary-fixed-dim": "#b9c7e0",
+                    "secondary-fixed-dim": "#e0c385",
+                    "surface": "#f8f9ff",
+                    "primary-fixed-dim": "#82d4db",
+                    "on-primary": "#ffffff",
+                    "surface-variant": "#d3e4fe",
+                    "secondary-fixed": "#fedf9e",
+                    "primary-container": "#1e7b82",
+                    "outline": "#6e797a",
+                    "on-primary-container": "#d5fbff",
+                    "on-tertiary-fixed": "#0d1c2f",
+                    "on-tertiary-container": "#f1f5ff",
+                    "on-secondary": "#ffffff",
+                    "on-secondary-container": "#78622d",
+                    "on-secondary-fixed-variant": "#584412",
+                    "inverse-on-surface": "#eaf1ff",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed-variant": "#004f54",
+                    "outline-variant": "#bec9c9",
+                    "secondary": "#715c27",
+                    "surface-bright": "#f8f9ff",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#637187",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#006970",
+                    "surface-container-low": "#eff4ff",
+                    "on-secondary-fixed": "#251a00",
+                    "surface-dim": "#cbdbf5",
+                    "on-surface": "#0b1c30",
+                    "primary-fixed": "#9ef0f8",
+                    "surface-container-highest": "#d3e4fe",
+                    "background": "#f8f9ff",
+                    "inverse-surface": "#213145",
+                    "secondary-container": "#fedf9e",
+                    "on-background": "#0b1c30",
+                    "on-tertiary-fixed-variant": "#3a485c",
+                    "primary": "#006167",
+                    "surface-container-high": "#dce9ff",
+                    "on-surface-variant": "#3e494a",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#002022",
+                    "tertiary-fixed": "#d5e3fd",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .camera-overlay {
+            mask-image: radial-gradient(ellipse 45% 60% at 50% 45%, transparent 95%, black 100%);
+            -webkit-mask-image: radial-gradient(ellipse 45% 60% at 50% 45%, transparent 95%, black 100%);
+        }
+        .scanner-line {
+            background: linear-gradient(90deg, transparent, #fedf9e, transparent);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm shadow-[#4a586d]/5 flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#006167] dark:text-[#1e7b82] cursor-pointer hover:opacity-80 transition-opacity">menu</span>
+<h1 class="text-xl font-serif italic text-[#006167] dark:text-[#1e7b82] tracking-tight">The Clinical Atelier</h1>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<span class="text-[#4a586d] dark:text-slate-400 font-sans Manrope text-sm cursor-pointer hover:opacity-80 transition-opacity">Команда</span>
+<span class="text-[#4a586d] dark:text-slate-400 font-sans Manrope text-sm cursor-pointer hover:opacity-80 transition-opacity">Работы</span>
+<span class="text-[#715c27] font-semibold font-sans Manrope text-sm cursor-pointer hover:opacity-80 transition-opacity">AI Mirror</span>
+</div>
+<div class="flex items-center">
+<button class="text-sm font-sans Manrope text-[#006167] dark:text-[#1e7b82] font-bold border-b border-[#006167] border-opacity-20 pb-0.5 hover:opacity-80 transition-opacity active:scale-95 duration-150">Лондон</button>
+</div>
+</header>
+<main class="min-h-screen pt-24 pb-32 px-4 md:px-8">
+<div class="max-w-6xl mx-auto flex flex-col lg:flex-row gap-12 items-start">
+<!-- Left Column: Camera View & Controls -->
+<div class="w-full lg:w-3/5 space-y-8">
+<div class="relative aspect-[4/5] md:aspect-square w-full bg-surface-container-highest rounded-3xl overflow-hidden shadow-2xl shadow-tertiary/10 group">
+<!-- Live Camera Feed Placeholder -->
+<div class="absolute inset-0 bg-neutral-900">
+<img alt="Портрет пациента перед клиническим сканированием" class="w-full h-full object-cover opacity-60 grayscale-[0.3]" data-alt="dramatic professional portrait of a man in front of a neutral grey background with soft cinematic lighting from above" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3pB5_JmTeYHz545OsVLw_nzCk8L7kUMFEK2F3hQcMWbMmirQ8ypZpcnXsmKJcxCy7_AvLte8OJ9dFEMtpDnh55zlMwHVngFEwrpQIAhDB4J1m17nekvM8qWWLmbKMP7TXf9JSz3qW9TiLpL-JI7V5JoTYrKqo4VUs-6-sbCr8FwYv-3ufN8F3KmyaE9DhgcdM2mM7BP4LdzZzGJFrppg9IQwVVcLTBNe3Tee7qiDsRsU41NJBF0f1-f7EdtmtVCghfPReCOh6qGQ"/>
+<!-- Tech Overlay -->
+<div class="absolute inset-0 camera-overlay bg-black/40"></div>
+<!-- Head Positioning Guide -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-[60%] h-[75%] border-2 border-secondary/40 rounded-[100%] relative">
+<div class="absolute top-1/2 left-0 w-full h-[1px] bg-secondary/20"></div>
+<div class="absolute left-1/2 top-0 h-full w-[1px] bg-secondary/20"></div>
+<!-- Corners Indicators -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-2 w-4 h-4 border-t-2 border-x-2 border-secondary rounded-t-full"></div>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-2 w-4 h-4 border-b-2 border-x-2 border-secondary rounded-b-full"></div>
+</div>
+</div>
+<!-- Scan Line Animation Placeholder -->
+<div class="absolute inset-0 pointer-events-none">
+<div class="scanner-line absolute top-1/3 left-0 right-0 h-[2px] opacity-60"></div>
+</div>
+</div>
+<!-- HUD Indicators -->
+<div class="absolute top-6 left-6 right-6 flex justify-between items-start pointer-events-none">
+<div class="bg-black/40 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/10 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+<span class="text-[10px] font-bold text-white tracking-[0.2em] uppercase">Съемка</span>
+</div>
+<div class="text-right">
+<div class="text-[10px] font-bold text-white/70 tracking-widest uppercase">Глубина анатомии</div>
+<div class="text-2xl font-headline italic text-secondary-fixed">89.4%</div>
+</div>
+</div>
+<!-- Camera Trigger -->
+<div class="absolute bottom-8 left-0 right-0 flex justify-center px-8">
+<div class="flex items-center gap-8 bg-black/40 backdrop-blur-xl p-4 rounded-full border border-white/10">
+<button class="p-3 rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-white">flip_camera_ios</span>
+</button>
+<button class="w-16 h-16 rounded-full border-4 border-white flex items-center justify-center group/shutter">
+<div class="w-12 h-12 rounded-full bg-white group-active/shutter:scale-90 transition-transform"></div>
+</button>
+<button class="p-3 rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-white">photo_library</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 px-4">
+<p class="text-tertiary font-medium text-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-sm">info</span>
+                        Разместите голову внутри направляющей для максимальной точности.
+                    </p>
+<div class="flex gap-4">
+<button class="px-8 py-3 rounded-full border border-outline-variant text-primary font-bold text-sm tracking-wide uppercase hover:bg-surface-container-low transition-colors" onclick="location.href='ai-results.html'">Пропустить</button>
+<button class="px-8 py-3 rounded-full bg-gradient-to-b from-primary to-primary-container text-white font-bold text-sm tracking-wide uppercase shadow-lg shadow-primary/20 active:translate-y-0.5 transition-all" onclick="location.href='ai-results.html'">Снять анфас</button>
+</div>
+</div>
+</div>
+<!-- Right Column: Process & Analysis -->
+<div class="w-full lg:w-2/5 space-y-10">
+<div class="space-y-4">
+<span class="text-secondary font-bold text-[10px] tracking-[0.3em] uppercase">Этап 01 / 03</span>
+<h2 class="text-4xl md:text-5xl font-headline text-primary leading-tight">AI Сканирование</h2>
+<p class="text-tertiary text-lg max-w-md font-light leading-relaxed">
+                        Для создания индивидуального превью восстановления нам необходимы три фотографии в высоком разрешении.
+                    </p>
+</div>
+<div class="space-y-4">
+<div class="grid grid-cols-3 gap-4">
+<!-- Step: Front -->
+<div class="bg-surface-container-lowest p-1 rounded-2xl shadow-sm border-2 border-primary/20">
+<div class="aspect-square rounded-xl bg-surface-container-low flex flex-col items-center justify-center gap-2 overflow-hidden relative">
+<span class="material-symbols-outlined text-primary text-3xl">face</span>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary">Анфас</span>
+<div class="absolute bottom-0 left-0 right-0 h-1 bg-primary"></div>
+</div>
+</div>
+<!-- Step: Left -->
+<div class="bg-surface-container p-1 rounded-2xl">
+<div class="aspect-square rounded-xl bg-white flex flex-col items-center justify-center gap-2 grayscale opacity-50">
+<span class="material-symbols-outlined text-tertiary text-3xl">side_navigation</span>
+<span class="text-[10px] font-bold uppercase tracking-wider text-tertiary">Левый профиль</span>
+</div>
+</div>
+<!-- Step: Right -->
+<div class="bg-surface-container p-1 rounded-2xl">
+<div class="aspect-square rounded-xl bg-white flex flex-col items-center justify-center gap-2 grayscale opacity-50">
+<span class="material-symbols-outlined text-tertiary text-3xl" style="transform: scaleX(-1);">side_navigation</span>
+<span class="text-[10px] font-bold uppercase tracking-wider text-tertiary">Правый профиль</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Analysis Card -->
+<div class="bg-white rounded-3xl p-8 shadow-xl shadow-tertiary/5 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-6 opacity-10">
+<span class="material-symbols-outlined text-6xl" style="font-variation-settings: 'FILL' 1;">neurology</span>
+</div>
+<div class="relative z-10 space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">precision_manufacturing</span>
+</div>
+<h3 class="text-xl font-headline text-on-surface">Точный анализ</h3>
+</div>
+<div class="space-y-4 text-on-surface-variant text-sm leading-relaxed">
+<p>Инструкция для анализа линии роста волос:</p>
+<ul class="list-disc pl-5 space-y-1">
+<li>Сделайте четкое фото при хорошем освещении.</li>
+<li>Уберите волосы со лба, чтобы линия роста была видна.</li>
+<li>Держите камеру на уровне глаз.</li>
+</ul>
+<p>Наш ИИ анализирует анатомию черепа, изгиб кожи головы и плотность фолликулов для симуляции естественного роста.</p>
+</div>
+<div class="space-y-3 pt-2">
+<div class="flex justify-between text-[10px] font-bold tracking-widest uppercase text-tertiary">
+<span>Сканирование поверхности</span>
+<span>Ожидание</span>
+</div>
+<div class="w-full h-1 bg-surface-container rounded-full overflow-hidden">
+<div class="w-1/4 h-full bg-secondary rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-3xl border-l-4 border-secondary">
+<p class="text-sm italic font-headline text-tertiary">
+                        «Основа искусства — это точность холста».
+                    </p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-between items-center px-4 md:px-0">
+<div class="bg-[#006167]/95 backdrop-blur-lg rounded-full w-full max-w-md mx-auto flex justify-between items-center p-1.5 shadow-2xl shadow-[#006167]/20">
+<a class="flex flex-1 items-center justify-center gap-2 text-white/90 py-4 hover:bg-[#1e7b82] transition-colors rounded-full font-sans Manrope uppercase tracking-widest text-[10px] font-bold" onclick="location.href=\'index.html\'; return false;" href="index.html">
+<span class="material-symbols-outlined text-xl">calendar_month</span>
+<span class="hidden sm:inline">Запись на консультацию</span>
+</a>
+<a class="flex flex-1 items-center justify-center gap-2 bg-[#715c27] text-white rounded-full py-4 mx-1 transition-all active:translate-y-0.5 duration-200 font-sans Manrope uppercase tracking-widest text-[10px] font-bold" data-popup="book" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">face_retouching_natural</span>
+<span class="hidden sm:inline">Запустить AI Mirror</span>
+</a>
+</div>
+</nav>
+<style>
+  .popup-overlay{position:fixed;inset:0;background:rgba(25,28,33,.5);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;z-index:100;animation:fadeIn .2s ease}
+  .popup-overlay.show{display:flex}
+  .popup-card{background:#fff;border-radius:24px;padding:32px;max-width:420px;width:90%;box-shadow:0 24px 64px -12px rgba(25,28,33,.2);animation:popIn .25s cubic-bezier(.2,.9,.3,1.2)}
+  .popup-title{font-family:Manrope,sans-serif;font-weight:800;font-size:22px;margin-bottom:8px;color:#191c21}
+  .popup-text{color:#424752;font-size:15px;line-height:1.5;margin-bottom:24px}
+  .popup-actions{display:flex;gap:12px;justify-content:flex-end}
+  .popup-btn{padding:12px 24px;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;transition:all .15s;border:none}
+  .popup-btn-primary{background:#006167;color:#fff}
+  .popup-btn-primary:hover{background:#1e7b82}
+  .popup-btn-secondary{background:#f2f3fb;color:#191c21}
+  .popup-btn-secondary:hover{background:#e7e8f0}
+  .popup-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:24px}
+  .popup-tile{padding:16px;border:1px solid #c2c6d4;border-radius:16px;cursor:pointer;text-align:center;font-weight:600;transition:all .15s}
+  .popup-tile:hover{border-color:#006167;background:#f2f3fb}
+  .toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#191c21;color:#fff;padding:14px 24px;border-radius:999px;font-weight:500;box-shadow:0 12px 32px -8px rgba(0,0,0,.3);z-index:200;animation:toastIn .3s cubic-bezier(.2,.9,.3,1.2)}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes popIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+  @keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+</style>
+<div id="popup-root"></div>
+<script>
+(function(){
+  const POPUPS={
+    connect:{title:'Book a Consultation',text:'Choose how you\'d like to connect with our specialists:',tiles:['Video Call','In-Clinic London','WhatsApp','Email'],confirm:null},
+    book:{title:'Request Consultation',text:'Our patient coordinator will contact you within 15 minutes to confirm your appointment.',confirm:'Confirm',toast:'Request sent ✓'},
+    save:{toast:'Saved to your profile ✓'},
+    share:{title:'Share Your Results',text:'Copy the link to share your AI hairline preview:',confirm:'Copy Link',toast:'Link copied ✓'},
+    call:{title:'Call Our Clinic',text:'London: +44 20 7946 0958\nMoscow: +7 495 123-45-67\n\nAvailable Mon–Sat, 9:00–19:00',confirm:'OK'},
+    filter:{title:'Filter',text:'Select a period:',tiles:['Today','This Week','This Month','All Time']},
+    hairlines:{title:'Choose Hairline Style',text:'Select a variant to preview on your photo:',tiles:['Natural Classic','Lower & Fuller','Maximum Coverage','Subtle Refinement']},
+  };
+  function showToast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200);}
+  window.__toast=showToast;
+  function show(type){
+    const cfg=POPUPS[type];if(!cfg)return;
+    if(!cfg.title&&cfg.toast){showToast(cfg.toast);return;}
+    const root=document.getElementById('popup-root');
+    const tiles=cfg.tiles?`<div class="popup-tiles">${cfg.tiles.map(t=>`<div class="popup-tile" data-tile="${t}">${t}</div>`).join('')}</div>`:'';
+    const actions=cfg.confirm?`<div class="popup-actions"><button class="popup-btn popup-btn-secondary" data-close>Cancel</button><button class="popup-btn popup-btn-primary" data-confirm>${cfg.confirm}</button></div>`:`<div class="popup-actions"><button class="popup-btn popup-btn-primary" data-close>Close</button></div>`;
+    root.innerHTML=`<div class="popup-overlay show" data-overlay><div class="popup-card"><div class="popup-title">${cfg.title}</div><div class="popup-text" style="white-space:pre-line">${cfg.text||''}</div>${tiles}${actions}</div></div>`;
+    root.querySelector('[data-overlay]').addEventListener('click',e=>{if(e.target.hasAttribute('data-overlay'))root.innerHTML='';});
+    root.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>root.innerHTML=''));
+    root.querySelectorAll('[data-tile]').forEach(t=>t.addEventListener('click',()=>{root.innerHTML='';showToast('Selected: '+t.dataset.tile);}));
+    const conf=root.querySelector('[data-confirm]');
+    if(conf)conf.addEventListener('click',()=>{root.innerHTML='';if(cfg.toast)showToast(cfg.toast);});
+  }
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-popup]');
+    if(b){e.preventDefault();show(b.dataset.popup);}
+    const a=e.target.closest('a[href="#"]');
+    if(a){e.preventDefault();showToast('Coming soon');}
+  });
+})();
+</script>
+
+</body></html>

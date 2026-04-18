@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#181c1b",
+                        "on-secondary-fixed-variant": "#005047",
+                        "primary-fixed": "#d6e3ff",
+                        "surface-container-high": "#e5e9e7",
+                        "background": "#f7faf8",
+                        "tertiary-fixed-dim": "#ffb59a",
+                        "on-tertiary-container": "#ffccbb",
+                        "on-background": "#181c1b",
+                        "surface-container-low": "#f1f4f2",
+                        "on-secondary-container": "#006f63",
+                        "outline-variant": "#bec9c6",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#2d3130",
+                        "primary": "#00468a",
+                        "on-secondary-fixed": "#00201c",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#ebefec",
+                        "on-primary-container": "#c5d9ff",
+                        "inverse-on-surface": "#eef1ef",
+                        "surface-bright": "#f7faf8",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#a8c8ff",
+                        "surface": "#f7faf8",
+                        "secondary": "#006b5f",
+                        "primary-container": "#005db4",
+                        "surface-variant": "#e0e3e1",
+                        "on-tertiary-fixed-variant": "#71361f",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#90f4e3",
+                        "tertiary-fixed": "#ffdbcf",
+                        "surface-container-highest": "#e0e3e1",
+                        "secondary-container": "#8df1e0",
+                        "on-primary-fixed": "#001b3d",
+                        "on-tertiary-fixed": "#380d00",
+                        "surface-tint": "#005db5",
+                        "secondary-fixed-dim": "#73d8c7",
+                        "tertiary": "#70351e",
+                        "on-surface-variant": "#3e4947",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#8d4c33",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#a8c8ff",
+                        "on-primary-fixed-variant": "#00468b",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#d7dbd9",
+                        "outline": "#6e7977"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar {
+            display: none;
+        }
+        body {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<!-- TopAppBar -->
+<header class="flex items-center justify-between px-6 h-16 w-full fixed top-0 z-50 bg-slate-50 dark:bg-slate-950 transition-opacity duration-300 ease-in-out">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-blue-900 dark:text-blue-400 cursor-pointer">menu</span>
+<h1 class="font-['Manrope'] font-bold text-lg tracking-tight text-blue-900 dark:text-blue-400">Contacts</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-slate-200">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Close up portrait of a professional man with a friendly smile, soft natural daylight in a bright modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT1PhYwacl8VjBhZLPLd6hZtkCHWZmWQGvHfmi0Sd3hllHK_Enh28A1xT4_tjLZ5Ctpnz-JE685V_UHokP3GKX0Veo60YBhfVAalSEMLEfQB_hdr1wDSMdYdmnZeP37Teo5l2MdJ58GVn7fYZCLwJG5IWbuurrIgnryvWCmvxntGacfuwpIGUcPuuE7XftANOuyvK3o0Z_aSm2p1RuM8VwiMvowWXvprriLag8-AhHXn9ZroFIpsZYEVvc9ajV4hA8auXbI6PNf3I"/>
+</div>
+</header>
+<main class="pt-16 pb-24">
+<!-- Search Bar Section -->
+<div class="px-6 py-4 sticky top-16 bg-surface z-40">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-outline">search</span>
+<input class="w-full bg-surface-container border-none rounded-xl py-3 pl-12 pr-4 focus:ring-2 focus:ring-primary/20 text-on-surface placeholder:text-outline/60" placeholder="Search contacts..." type="text"/>
+</div>
+</div>
+<!-- Quick Access / Favorites - Asymmetric Bento Feel -->
+<section class="px-6 mb-8">
+<h2 class="font-headline font-bold text-sm text-primary mb-4 uppercase tracking-widest">Pinned</h2>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col items-center justify-center text-center">
+<div class="w-16 h-16 rounded-full mb-3 border-2 border-primary-fixed p-0.5">
+<img class="w-full h-full object-cover rounded-full" data-alt="Professional woman with warm expression, outdoor soft natural lighting with blurred greenery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU228-isjFwXrNqQd-1aod58cQv-k4hldM62JBqBl6OxNGpWS637kaU0v_Vr09yxkdpGyvwYQRrTRmu6Cc4IrRLHogZivEuNOrQeLhvK8gKKoP2ZGMailXIsXF0dKDdB6-wn0lofv3ojmFa534q_b0h_lTxzi4uf6rwzUgdHgehT0uLroW8l6Y4EQgbttdDFf5rAJgRsHqgrpx0YUhLmp0tMPXSHPMDzS6hFURZXFuySWT2SxnHDTGdgavX70aYROMV91EMeWL9Hg"/>
+</div>
+<span class="font-headline font-bold text-sm">Aria Chen</span>
+<span class="text-xs text-outline">Work</span>
+</div>
+<div class="bg-secondary-container/20 p-4 rounded-xl flex flex-col items-center justify-center text-center">
+<div class="w-16 h-16 rounded-full mb-3 border-2 border-secondary p-0.5">
+<img class="w-full h-full object-cover rounded-full" data-alt="Middle-aged man with beard and glasses, cinematic studio lighting with dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH-sulEnckZoMXXHOedlOIGw-WGek8Tyc1W91Bddq2a5a7FL3po-hPZLmwmIwoSuERkeXVbeir6DJoFbRF3riifm3yG0tHNFZv1llaeFyAkpPjofbZC7ePhESM0nUuNYk04uYBpJI6iq-gjpDc9-agpqzWyIibmRvj9V1bCtjfVjkTBnf3D7ERkVAHzqqWArQlQ0m3duxvnAH758jZbpSfd2D1FSycE6VDQ7FgzsWGTmPESQ6RMtsStQOLwzDMRh8Yrg_yISX_iXE"/>
+</div>
+<span class="font-headline font-bold text-sm">Marcus Bell</span>
+<span class="text-xs text-on-secondary-container">Mobile</span>
+</div>
+</div>
+</section>
+<!-- Alphabetical List Content -->
+<div class="relative flex pr-8">
+<div class="flex-1">
+<!-- Group A -->
+<div class="mb-6">
+<div class="px-6 py-2 sticky top-[136px] bg-surface/90 backdrop-blur-sm z-30">
+<span class="font-headline font-extrabold text-2xl text-primary/30">A</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center px-6 py-3 hover:bg-surface-container-low transition-colors group">
+<div class="w-11 h-11 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold mr-4">
+                                AA
+                            </div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface">Aaron Atkinson</p>
+<p class="text-xs text-outline">aaron.atk@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center px-6 py-3 hover:bg-surface-container-low transition-colors group">
+<div class="w-11 h-11 rounded-full overflow-hidden mr-4">
+<img class="w-full h-full object-cover" data-alt="Young woman with joyful expression, natural bright setting, high-end photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzS6-aSJomJjK8S0Wa_GdI-ZmVS31sOpxB3XhM7-_YBHtQutd4y_aPcYNhRBTj19M9ITIlEyx3TRVc5UkQ3c-df0XvuhuKVHyJOd7bevWuCtgAw7X9vtIW08kwQUgd5QT5Z2ndPQ55BteSfC2DNQatcBELA1pcD2xFXhX73LPGoEmQqXLoyOS2VfN-Ex7Z9jjk1Gi-VjDGGN_miUaozPQ1w3EEEgw9slHxO5wqS9weeAc2Rz7dLvfAU96Z6dO9-ljBexLZYWuY0V0"/>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface">Abigail Adams</p>
+<p class="text-xs text-outline">+1 (555) 012-3456</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Group B -->
+<div class="mb-6">
+<div class="px-6 py-2 sticky top-[136px] bg-surface/90 backdrop-blur-sm z-30">
+<span class="font-headline font-extrabold text-2xl text-primary/30">B</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center px-6 py-3 hover:bg-surface-container-low transition-colors group">
+<div class="w-11 h-11 rounded-full overflow-hidden mr-4">
+<img class="w-full h-full object-cover" data-alt="Close-up of a smiling man with sharp features, warm evening sunlight lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSN6MZX2-JArHaLbz2o-CVCwxN8NNQEGxkO89R9jPt4CcskxheQsF0az1vUn3fHZszq7qSo5fFBXExt6Vgi2xKqZUGYJgF5AonH4QoKDSOwpHGBeZxxEzdg9pEY25I4COwOkscMJW9imOYx5_dJrPA2cx6RJWoJdOPb1yqHBNO1EUK_Q2HyvBDeQQomzTZ1V68oD3oOQ7fYUuZK2tHThuSsXpCtTV_29eHVapKn_vB1Wcc30f5iG3_r8iU4YCbx874fTdljBKZxqo"/>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface">Benjamin Thorne</p>
+<p class="text-xs text-outline">+1 (555) 789-0123</p>
+</div>
+</div>
+<div class="flex items-center px-6 py-3 hover:bg-surface-container-low transition-colors group">
+<div class="w-11 h-11 rounded-full bg-secondary/10 flex items-center justify-center text-secondary font-bold mr-4">
+                                BR
+                            </div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface">Brooke Richards</p>
+<p class="text-xs text-outline">brooke.r@corp.com</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Group C -->
+<div class="mb-6">
+<div class="px-6 py-2 sticky top-[136px] bg-surface/90 backdrop-blur-sm z-30">
+<span class="font-headline font-extrabold text-2xl text-primary/30">C</span>
+</div>
+<div class="space-y-1">
+<div class="flex items-center px-6 py-3 hover:bg-surface-container-low transition-colors group">
+<div class="w-11 h-11 rounded-full overflow-hidden mr-4">
+<img class="w-full h-full object-cover" data-alt="Elegant woman with neutral expression, minimalist studio lighting, high fashion photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFbNUIIeLRViHMcaclkzjdci-9SRwZIksFpK-Gye5DRF3GGjgbP8IzbD1EB1KYjXCSEsYo-ED6PaG75MMX1unhmvWLr0KmBTSF3J1OcOuSKDGgfGiJmB6FP70tYGOuvVUHBFrgqRt3tghPIE3V255epF-GnkTILsnCZSluIfMfcRypzVIXAlf0GLv4qE_V-CCYVOer3GhavbRtYv0Sv5eujvdCAmksA_gZQko08F3jCqG_cRz7UcGMsRAmmcbTSJvfkl0QpB6MBgo"/>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface">Camila Vance</p>
+<p class="text-xs text-outline">+1 (555) 234-5678</p>
+</div>
+</div>
+<div class="flex items-center px-6 py-3 hover:bg-surface-container-low transition-colors group">
+<div class="w-11 h-11 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary font-bold mr-4">
+                                CW
+                            </div>
+<div class="flex-1">
+<p class="font-semibold text-on-surface">Cyrus Walker</p>
+<p class="text-xs text-outline">c.walker@nexus.com</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Alphabetical Quick-Scroll -->
+<div class="fixed right-0 top-40 h-[calc(100vh-280px)] flex flex-col justify-between items-center px-2 text-[10px] font-bold text-outline uppercase">
+<span>A</span><span>B</span><span class="text-primary scale-125">C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span><span>I</span><span>J</span><span>K</span><span>L</span><span>M</span><span>N</span><span>O</span><span>P</span><span>Q</span><span>R</span><span>S</span><span>T</span><span>U</span><span>V</span><span>W</span><span>X</span><span>Y</span><span>Z</span>
+</div>
+</div>
+</main>
+<!-- Floating Action Button (FAB) - Suppression logic: Primary purpose matches (Add Contact) -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-full shadow-lg flex items-center justify-center z-50 hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">person_add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-4 bg-slate-50/70 dark:bg-slate-950/70 backdrop-blur-xl z-50 border-t border-slate-200/20 shadow-[0_-8px_24px_rgba(0,0,0,0.06)]">
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-2 opacity-60 hover:opacity-100 transition-opacity active:scale-95 duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Recents</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-blue-900 dark:bg-blue-800 text-white rounded-full px-6 py-2 transition-all scale-105 active:scale-95 duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="contacts" style="font-variation-settings: 'FILL' 1;">contacts</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Contacts</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 px-4 py-2 opacity-60 hover:opacity-100 transition-opacity active:scale-95 duration-200 cursor-pointer">
+<span class="material-symbols-outlined" data-icon="dialpad">dialpad</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-widest mt-1">Keypad</span>
+</div>
+</nav>
+<style>
+  .popup-overlay{position:fixed;inset:0;background:rgba(25,28,33,.5);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;z-index:100;animation:fadeIn .2s ease}
+  .popup-overlay.show{display:flex}
+  .popup-card{background:#fff;border-radius:24px;padding:32px;max-width:420px;width:90%;box-shadow:0 24px 64px -12px rgba(25,28,33,.2);animation:popIn .25s cubic-bezier(.2,.9,.3,1.2)}
+  .popup-title{font-family:Manrope,sans-serif;font-weight:800;font-size:22px;margin-bottom:8px;color:#191c21}
+  .popup-text{color:#424752;font-size:15px;line-height:1.5;margin-bottom:24px}
+  .popup-actions{display:flex;gap:12px;justify-content:flex-end}
+  .popup-btn{padding:12px 24px;border-radius:999px;font-weight:600;font-size:14px;cursor:pointer;transition:all .15s;border:none}
+  .popup-btn-primary{background:#006167;color:#fff}
+  .popup-btn-primary:hover{background:#1e7b82}
+  .popup-btn-secondary{background:#f2f3fb;color:#191c21}
+  .popup-btn-secondary:hover{background:#e7e8f0}
+  .popup-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:24px}
+  .popup-tile{padding:16px;border:1px solid #c2c6d4;border-radius:16px;cursor:pointer;text-align:center;font-weight:600;transition:all .15s}
+  .popup-tile:hover{border-color:#006167;background:#f2f3fb}
+  .toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);background:#191c21;color:#fff;padding:14px 24px;border-radius:999px;font-weight:500;box-shadow:0 12px 32px -8px rgba(0,0,0,.3);z-index:200;animation:toastIn .3s cubic-bezier(.2,.9,.3,1.2)}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+  @keyframes popIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+  @keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+</style>
+<div id="popup-root"></div>
+<script>
+(function(){
+  const POPUPS={
+    connect:{title:'Book a Consultation',text:'Choose how you\'d like to connect with our specialists:',tiles:['Video Call','In-Clinic London','WhatsApp','Email'],confirm:null},
+    book:{title:'Request Consultation',text:'Our patient coordinator will contact you within 15 minutes to confirm your appointment.',confirm:'Confirm',toast:'Request sent ✓'},
+    save:{toast:'Saved to your profile ✓'},
+    share:{title:'Share Your Results',text:'Copy the link to share your AI hairline preview:',confirm:'Copy Link',toast:'Link copied ✓'},
+    call:{title:'Call Our Clinic',text:'London: +44 20 7946 0958\nMoscow: +7 495 123-45-67\n\nAvailable Mon–Sat, 9:00–19:00',confirm:'OK'},
+    filter:{title:'Filter',text:'Select a period:',tiles:['Today','This Week','This Month','All Time']},
+    hairlines:{title:'Choose Hairline Style',text:'Select a variant to preview on your photo:',tiles:['Natural Classic','Lower & Fuller','Maximum Coverage','Subtle Refinement']},
+  };
+  function showToast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2200);}
+  window.__toast=showToast;
+  function show(type){
+    const cfg=POPUPS[type];if(!cfg)return;
+    if(!cfg.title&&cfg.toast){showToast(cfg.toast);return;}
+    const root=document.getElementById('popup-root');
+    const tiles=cfg.tiles?`<div class="popup-tiles">${cfg.tiles.map(t=>`<div class="popup-tile" data-tile="${t}">${t}</div>`).join('')}</div>`:'';
+    const actions=cfg.confirm?`<div class="popup-actions"><button class="popup-btn popup-btn-secondary" data-close>Cancel</button><button class="popup-btn popup-btn-primary" data-confirm>${cfg.confirm}</button></div>`:`<div class="popup-actions"><button class="popup-btn popup-btn-primary" data-close>Close</button></div>`;
+    root.innerHTML=`<div class="popup-overlay show" data-overlay><div class="popup-card"><div class="popup-title">${cfg.title}</div><div class="popup-text" style="white-space:pre-line">${cfg.text||''}</div>${tiles}${actions}</div></div>`;
+    root.querySelector('[data-overlay]').addEventListener('click',e=>{if(e.target.hasAttribute('data-overlay'))root.innerHTML='';});
+    root.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>root.innerHTML=''));
+    root.querySelectorAll('[data-tile]').forEach(t=>t.addEventListener('click',()=>{root.innerHTML='';showToast('Selected: '+t.dataset.tile);}));
+    const conf=root.querySelector('[data-confirm]');
+    if(conf)conf.addEventListener('click',()=>{root.innerHTML='';if(cfg.toast)showToast(cfg.toast);});
+  }
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-popup]');
+    if(b){e.preventDefault();show(b.dataset.popup);}
+    const a=e.target.closest('a[href="#"]');
+    if(a){e.preventDefault();showToast('Coming soon');}
+  });
+})();
+</script>
+
+</body></html>
